@@ -1,9 +1,9 @@
 Drawdown en bourse : ton action perd 50 %… combien pour revenir ?
-Réponse : +100 %. Une baisse se mesure en %, la remontée se paie en plus de %.
+Réponse : +100 %.
 
-Le drawdown, c'est la chute d'un placement depuis son plus haut. Et plus elle est profonde, plus le chemin du retour est long : −20 % demande +25 %, −30 % demande +43 %, −80 % demande +400 %.
+Le drawdown, c'est la chute depuis le plus haut. Plus elle est profonde, plus le retour est long : −20 % demande +25 %, −30 % demande +43 %, −80 % demande +400 %.
 
-En vrai (cours Lucide du 30/11/2026, baisse depuis le plus haut sur 1 an) : Hermès −43,6 %, il lui faudrait +77,4 % pour retrouver ce plus haut ; LVMH −37,7 %, soit +60,6 %. Constat passé, pas une prévision.
+En vrai (cours au 30/11/2026, depuis le plus haut sur 1 an) : Hermès −43,6 % → +77,4 % pour y revenir ; LVMH −37,7 % → +60,6 %. Constat passé, pas une prévision.
 
 Repère indicatif : avant d'acheter, regarde la pire baisse passée, pas seulement le rendement.
 
