@@ -1,0 +1,31 @@
+Cette stratégie publiée promettait +6 % par an. Je l'ai testée sur 12 ans.
+Résultat : −2,70 % par an après frais. 3 années positives sur 13.
+
+Tout rassurait : une revue de référence (Journal of Financial Economics, 2018), une idée simple (si la 1re demi-heure du S&P 500 monte, la dernière aussi) et +6,3 % par an avant frais sur 1999-2012. Le genre de « preuve » qui coûte des soirées… puis de l'argent.
+
+Je l'ai rejouée sur 3 064 séances, de 2014 à 2026, avec 0,01 % de frais :
+→ −0,19 % par an avant frais
+→ −2,70 % par an après frais
+→ 3 années positives sur 13
+
+Pourquoi ? Sur 97 anomalies publiées, les rendements baissent de 58 % après publication (McLean & Pontiff, Journal of Finance, 2016). Un avantage connu de tous finit arbitré.
+
+Le repère, avec ou sans Lucide, avant de croire un backtest :
+1. Les règles étaient-elles fixées avant les résultats ?
+2. Les frais sont-ils inclus ?
+3. Le résultat bat-il le hasard ?
+
+Votre temps vaut mieux que la chasse au signal. Avec Lucide, votre portefeuille est analysé pendant que vous travaillez :
+→ environ 25 000 actions notées sur 100, à partir des comptes publiés
+→ les mêmes règles pour toutes, écrites à l'avance et publiques (lucide.finance/methodologie)
+→ aucun graphique à surveiller : vous gardez la décision
+
+👉 Le test complet : lucide.finance/blog/bot-de-trading-rentable?utm_source=facebook&utm_medium=social&utm_campaign=serie_trading&utm_content=lucide_li_c3_18
+
+Avant de chercher le bon trade, regardez ce que votre Livret A vous coûte 👉 lucide.finance/outils/epargne-qui-dort?utm_source=facebook&utm_medium=social&utm_campaign=serie_trading&utm_content=lucide_li_c3_18
+
+Et vous, quelle « stratégie miracle » avez-vous déjà vue passer ?
+
+⚠️ Contenu informatif, ne constitue pas un conseil en investissement. Résultats passés (backtest), non garantis.
+
+#Trading #Bourse #Investissement #Backtest #FinancePersonnelle

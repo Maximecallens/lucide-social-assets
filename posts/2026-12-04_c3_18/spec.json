@@ -1,0 +1,10 @@
+{
+ "pill": "J'AI TESTÉ",
+ "eyebrow": "SÉRIE TRADING · TEST N°4",
+ "title": "Cette stratégie publiée promettait <em>+6&nbsp;%</em> par an. Je l'ai testée sur 12&nbsp;ans.",
+ "title_size": 64,
+ "middle_html": "<div style=\"margin-top:-10px\"><div class=\"vs\"><div class=\"a\"><div class=\"k\">PROMIS · 1999–2012</div><div style=\"font-family:'Inter Display',Inter;font-size:92px;font-weight:800;color:#A9B6C8;line-height:1\">+6,3&nbsp;%</div><div style=\"font-size:25px;color:#A9B6C8;margin-top:12px\">par an, <b style=\"color:#E6ECF4\">avant frais</b><br>Journal of Financial Economics, 2018</div></div><div class=\"b\"><div class=\"k\">MON TEST · 2014–2026</div><div style=\"font-family:'Inter Display',Inter;font-size:92px;font-weight:800;color:#FFFFFF;line-height:1\">−2,70&nbsp;%</div><div style=\"font-size:25px;color:#E6ECF4;margin-top:12px\">par an, <b style=\"color:#5DCAA5\">après frais</b><br>3&nbsp;064 séances du S&amp;P&nbsp;500</div></div></div><div class=\"card\" style=\"margin-top:22px;padding:24px 36px;gap:30px\"><div style=\"font-family:'Inter Display',Inter;font-size:64px;font-weight:800;color:#1D9E75;line-height:1;flex:none\">3&nbsp;/&nbsp;13</div><div style=\"font-size:27px;color:#E6ECF4;line-height:1.3\">années positives seulement.<br><span class=\"muted\" style=\"font-size:23px\">Frais testés : 0,01&nbsp;% par opération. Résultats passés.</span></div></div></div>",
+ "chips": [],
+ "cta": "<span style=\"font-size:27px\">Le test en détail &rarr; lucide.finance/blog</span>",
+ "alt": "Série trading, épisode 4 : la stratégie de momentum de fin de séance du S&P 500, publiée avec +6,3 % par an avant frais (1999-2012), rejouée sur 3 064 séances de 2014 à 2026 : −2,70 % par an après frais, 3 années positives sur 13."
+}
