@@ -1,0 +1,6 @@
+TITRE: Nvidia : l'info était publique 14 jours avant la chute. Pouvait-on la voir ? #Shorts
+DESCRIPTION: 29 octobre 2026 : le New York Times rapporte que Jensen Huang aurait été la cible d'un espion chinois (Nvidia dément) ; 6 articles sur 47 consacrés à Nvidia ce jour-là, action à 213,66 $. 12 novembre : démission. 20 novembre : clôture à 125,53 $ (−41 %), sur fond de scandale, d'élections et de chute des valeurs de l'IA ; 23 novembre : réintégration, +31,5 % en une séance. J'ai testé un radar automatique de news (pic d'articles ×3, tonalité en baisse, volume ×2) sur 30 grandes valeurs américaines pendant 12 mois : 50 alertes, suivies d'une baisse de plus de 5 % dans la semaine 1 fois sur 5, contre 13 % au hasard ; sur Nvidia, aucune alerte complète. Résultats passés (backtest), cours et actualités EODHD.
+👉 Ton action a chuté ? Outil gratuit : lucide.finance/outils/action-en-chute?utm_source=youtube&utm_medium=social&utm_campaign=radar_news&utm_content=lucide_sh_19
+Contenu informatif, ne constitue pas un conseil en investissement.
+#nvidia #bourse #investissement
+TAGS: nvidia, nvidia action, jensen huang, nvidia chute, action nvidia 2026, bourse, investir en bourse, backtest, actualités bourse, analyse fondamentale

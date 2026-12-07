@@ -1,0 +1,144 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* Short hors série — Nvidia : le radar de news testé (07/12/2026). Gabarit posts/2026-12-03_sh_18.
+   Données : clôtures NVDA EODHD (1er oct. - 4 déc. 2026) ; backtest radar sur 30 valeurs US (raw/radar du dépôt market-research). */
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;background:#0A1628;font-family:Inter,sans-serif;color:#fff;position:relative;overflow:hidden}
+.deco{position:absolute}
+.wrap{position:absolute;inset:230px 90px 290px 90px;display:flex;flex-direction:column}
+.head{display:flex;align-items:center;gap:22px;color:#5DCAA5;font-size:28px;font-weight:600;letter-spacing:1.5px}
+.pill{border:2px solid #1D9E75;border-radius:999px;padding:8px 22px;font-size:24px;letter-spacing:2px}
+.ep{margin-left:auto;color:#A9B6C8;font-size:26px;letter-spacing:2px}
+h1{font-family:'Inter Display',Inter,sans-serif;font-weight:800;font-size:96px;line-height:1.02;letter-spacing:-4px;margin-top:40px}
+h1 em{font-style:normal;color:#1D9E75}
+.rule{height:7px;background:#1D9E75;border-radius:4px;margin-top:34px}
+.stage{position:relative;margin-top:40px;height:760px}
+.card{position:absolute;inset:0;background:#0F2036;border:2px solid #1C3550;border-radius:32px;padding:44px 42px;display:flex;flex-direction:column}
+.t{font-size:24px;letter-spacing:2.5px;color:#5DCAA5;font-weight:600}
+.hook{position:absolute;left:80px;right:70px;top:420px;font-family:'Inter Display',Inter,sans-serif;font-weight:800;font-size:132px;line-height:1.02;letter-spacing:-5px;transform-origin:0 50%}
+.hook .w{display:block}
+.hook em{font-style:normal;color:#1D9E75}
+.mega{font-family:'Inter Display';font-weight:800;font-size:150px;line-height:1;color:#1D9E75;letter-spacing:-5px;white-space:nowrap}
+.fact{margin-top:22px;font-size:34px;font-weight:600;color:#E6ECF4;line-height:1.35}
+.fact em{font-style:normal;color:#1D9E75;font-weight:800}
+.src{margin-top:auto;font-size:22px;color:#5B6B85;line-height:1.3}
+.cmp{display:flex;gap:26px;margin-top:34px}
+.cmp>div{flex:1;border:2px solid #1C3550;border-radius:24px;padding:28px}
+.cmp .k{font-size:24px;letter-spacing:2px;color:#A9B6C8;font-weight:600}
+.cmp .v{font-family:'Inter Display';font-weight:800;font-size:96px;line-height:1.05;margin-top:10px;white-space:nowrap}
+.cmp .l{font-size:28px;color:#E6ECF4;line-height:1.3;margin-top:8px}
+.cmp .g{border-color:#1D9E75}.cmp .g .k{color:#5DCAA5}
+.cta{margin-top:auto;align-self:stretch;text-align:center}
+.cta .a{border:3px solid #1D9E75;background:rgba(29,158,117,.14);color:#5DCAA5;border-radius:20px;padding:24px 30px;font-size:34px;font-weight:700;white-space:nowrap}
+.cta .b{margin-top:18px;color:#A9B6C8;font-size:28px}
+.foot{position:absolute;left:90px;right:90px;bottom:190px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:16px}.brand .n{font-size:36px;font-weight:700;letter-spacing:1px}
+.disc{color:#5B6B85;font-size:20px;text-align:right;line-height:1.3}
+.hviz{position:absolute;left:90px;right:90px;top:1120px;height:420px}
+</style></head><body>
+<svg class="deco" id="deco" viewBox="0 0 400 400" width="700" height="700" style="right:-300px;top:1080px">
+<rect x="58" y="58" width="284" height="284" transform="rotate(45 200 200)" fill="none" stroke="#123a44" stroke-width="2"/>
+<rect x="108" y="108" width="184" height="184" transform="rotate(45 200 200)" fill="none" stroke="#123a44" stroke-width="2"/>
+<rect x="150" y="150" width="100" height="100" transform="rotate(45 200 200)" fill="none" stroke="#10303a" stroke-width="1.5"/></svg>
+<!-- Accroche (0-2 s) : sans le résultat -->
+<svg class="hviz" id="hviz" viewBox="0 0 900 420"><polyline id="hline" fill="none" stroke="#1D9E75" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" points=""/></svg>
+<div class="hook" id="hook"><span class="w" id="h1a">L'info était</span><span class="w" id="h1b">là. <em>14 jours</em></span><span class="w" id="h1c"><em>avant.</em></span></div>
+<div class="wrap" id="wrap">
+  <div class="head" id="head">
+    <svg viewBox="0 0 100 100" width="70" height="70"><rect x="17" y="17" width="66" height="66" transform="rotate(45 50 50)" fill="none" stroke="#0F6E56" stroke-width="4"/><rect x="31" y="31" width="38" height="38" transform="rotate(45 50 50)" fill="none" stroke="#1D9E75" stroke-width="3"/><circle cx="50" cy="50" r="8" fill="#1D9E75"/></svg>
+    <span class="pill">J'AI TESTÉ</span><span class="ep">NVIDIA · 2026</span></div>
+  <h1 id="h1">Pouvait-on voir<br>venir <em>la chute</em>&nbsp;?</h1>
+  <div class="rule" id="rule"></div>
+  <div class="stage">
+    <div class="card" id="sA">
+      <div class="t">COURS DE CLÔTURE NVIDIA · 1<sup>ER</sup> OCT. → 4 DÉC.</div>
+      <svg id="chart" viewBox="0 0 820 560" style="margin-top:20px;overflow:visible">
+        <polyline id="line" fill="none" stroke="#1D9E75" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" points=""/>
+        <g id="m1" opacity="0"><line id="m1l" stroke="#A9B6C8" stroke-width="3" stroke-dasharray="8 8"/><circle id="m1c" r="12" fill="#fff"/><text id="m1t" text-anchor="end" fill="#fff" font-family="Inter" font-size="30" font-weight="700"></text><text id="m1s" text-anchor="end" fill="#A9B6C8" font-family="Inter" font-size="26"></text></g>
+        <g id="m2" opacity="0"><circle id="m2c" r="12" fill="#fff"/><text id="m2t" fill="#fff" font-family="Inter" font-size="30" font-weight="700" text-anchor="end"></text></g>
+        <g id="m3" opacity="0"><circle id="m3c" r="14" fill="#1D9E75"/><text id="m3t" fill="#1D9E75" font-family="Inter Display,Inter" font-size="54" font-weight="800" text-anchor="end"></text><text id="m3s" fill="#E6ECF4" font-family="Inter" font-size="26" text-anchor="end"></text></g>
+        <g id="m4" opacity="0"><text id="m4t" fill="#5DCAA5" font-family="Inter Display,Inter" font-size="40" font-weight="800" text-anchor="middle"></text><text id="m4s" fill="#A9B6C8" font-family="Inter" font-size="24" text-anchor="middle"></text></g>
+      </svg>
+      <div class="src" id="srcA">Sources : cours EODHD ; démission le 12/11, réintégration le 23/11 (communiqués Nvidia).</div>
+    </div>
+    <div class="card" id="sB">
+      <div class="t">LE RADAR TESTÉ · 30 VALEURS US · 12 MOIS</div>
+      <div class="fact" id="fb1">Pic d'articles <em>×3</em> + news plus négatives + volume <em>×2</em>.</div>
+      <div class="cmp" id="cmp">
+        <div class="g"><div class="k">APRÈS UNE ALERTE</div><div class="v" id="vA">0 %</div><div class="l">baisse &gt; 5 % dans la semaine</div></div>
+        <div><div class="k">AU HASARD</div><div class="v" id="vB" style="color:#A9B6C8">0 %</div><div class="l">n'importe quel jour</div></div>
+      </div>
+      <div class="fact" id="fb2">Sur Nvidia : <em>aucune alerte complète</em>. Le 1er signal partiel arrive à −30 %.</div>
+      <div class="src" id="srcB">50 alertes, 7 490 jours de cotation, déc. 2025 → déc. 2026. Résultats passés.</div>
+    </div>
+    <div class="card" id="sC">
+      <div class="t">CE QUI NE BOUGE PAS À LA VITESSE DES TITRES</div>
+      <div class="fact" id="fc1" style="font-size:40px">Les news arrivent <em>noyées</em> ou <em>trop tard</em>.</div>
+      <div class="fact" id="fc2" style="font-size:40px;margin-top:40px">Les comptes de Nvidia, début décembre :</div>
+      <div class="mega" id="mc" style="margin-top:20px">0/100</div>
+      <div class="fact" id="fc3" style="font-size:30px;color:#A9B6C8">Core Quality Lucide · ROIC 70 % · marge 66 %</div>
+    </div>
+  </div>
+  <div class="cta" id="cta"><div class="a">Ton action a chuté ? → lucide.finance</div><div class="b">Outil gratuit · ce qui s'est passé après les chutes comparables</div></div>
+</div>
+<div class="foot" id="foot">
+  <div class="brand"><svg viewBox="0 0 100 100" width="52" height="52"><rect x="17" y="17" width="66" height="66" transform="rotate(45 50 50)" fill="none" stroke="#0F6E56" stroke-width="4"/><rect x="31" y="31" width="38" height="38" transform="rotate(45 50 50)" fill="none" stroke="#1D9E75" stroke-width="3"/><circle cx="50" cy="50" r="8" fill="#1D9E75"/></svg><span class="n">LUCIDE</span></div>
+  <div class="disc">Contenu informatif · ne constitue pas<br>un conseil en investissement.</div>
+</div>
+<script>
+window.DURATION=23;
+const D=[["10-01",230.86],["10-02",233.95],["10-05",238.9],["10-06",239.24],["10-07",237.47],["10-08",230.48],["10-09",229.28],["10-12",226.32],["10-13",228.52],["10-14",221.3],["10-15",217.23],["10-16",214.13],["10-19",217.09],["10-20",216.47],["10-21",221.97],["10-22",212.21],["10-23",210.96],["10-26",216],["10-27",217.94],["10-28",215.38],["10-29",213.66],["10-30",204.64],["11-02",202.06],["11-03",206.69],["11-04",200.13],["11-05",181.6],["11-06",186.64],["11-09",178.67],["11-10",168.89],["11-11",173.73],["11-12",166.19],["11-13",162.85],["11-16",156.14],["11-17",155.46],["11-18",150.96],["11-19",145.98],["11-20",125.53],["11-23",165.05],["11-24",155.38],["11-25",149.3],["11-27",150.49],["11-30",152.55],["12-01",156.67],["12-02",151.72],["12-03",150.57],["12-04",138.81]];
+// Vérifié (Python) : 125,53/213,66-1 = -41,2 % ; 165,05/125,53-1 = +31,5 % ; 166,19/239,24-1 = -30,5 %.
+// Backtest : signal complet 20,0 % (10/50) vs 13,4 % de base.
+const clamp=x=>Math.max(0,Math.min(1,x));
+const ease=x=>{x=clamp(x);return 1-Math.pow(1-x,3)};
+const p=(t,a,d)=>ease((t-a)/d);
+const $=id=>document.getElementById(id);
+function show(el,k,dy=40){el.style.opacity=k;el.style.transform=`translateY(${(1-k)*dy}px)`;}
+function scene(el,t,a,b){const k=Math.min(p(t,a,0.4),1-p(t,b-0.4,0.4)); el.style.opacity=k; el.style.transform=`translateY(${(1-k)*30}px)`;}
+const W=820,H=470,lo=115,hi=245;
+const X=i=>i/(D.length-1)*W, Y=v=>40+(hi-v)/(hi-lo)*H;
+const idx=k=>D.findIndex(d=>d[0]===k);
+function pts(n,fx,fy){let s=[];const m=Math.floor(n);for(let i=0;i<=m&&i<D.length;i++)s.push(fx(i)+','+fy(D[i][1]));if(m<D.length-1&&n>m){const f=n-m;const x=fx(m)+(fx(m+1)-fx(m))*f, y=fy(D[m][1]+(D[m+1][1]-D[m][1])*f);s.push(x+','+y);}return s.join(' ');}
+window.renderFrame=function(t){
+  // accroche
+  const out=p(t,1.9,0.4);
+  const hk=$('hook'); hk.style.opacity=1-out; hk.style.transform=`scale(${1.06-0.06*p(t,0,1.9)+0.15*out})`;
+  [['h1a',0],['h1b',0.3],['h1c',0.65]].forEach(([id,a])=>{const k=a===0?1:p(t,a,0.35);const e=$(id);e.style.opacity=k;e.style.transform=`translateX(${(1-(a===0?p(t,0,0.6):k))*-30}px)`;});
+  $('hline').setAttribute('points',pts((D.length-1)*p(t,0,1.8),i=>i/(D.length-1)*900,v=>20+(hi-v)/(hi-lo)*380));
+  $('hviz').style.opacity=1-out;
+  show($('head'),p(t,2.05,0.4)); show($('h1'),p(t,2.1,0.4),50);
+  $('rule').style.width=(110*p(t,2.3,0.4))+'px';
+  // scène A : le graphique
+  scene($('sA'),t,2.2,10.2);
+  $('line').setAttribute('points',pts((D.length-1)*p(t,2.6,4.4),X,Y));
+  const i1=idx('10-29'),i2=idx('11-12'),i3=idx('11-20'),i4=idx('11-23');
+  $('m1c').setAttribute('cx',X(i1));$('m1c').setAttribute('cy',Y(D[i1][1]));
+  $('m1l').setAttribute('x1',X(i1));$('m1l').setAttribute('x2',X(i1));$('m1l').setAttribute('y1',Y(D[i1][1])+16);$('m1l').setAttribute('y2',Y(D[i1][1])+90);
+  $('m1t').setAttribute('x',X(i1)+10);$('m1t').setAttribute('y',Y(D[i1][1])+125);$('m1t').textContent='29 oct. : l’info sort';
+  $('m1s').setAttribute('x',X(i1)+10);$('m1s').setAttribute('y',Y(D[i1][1])+160);$('m1s').textContent='6 articles sur 47 · 213,66 $';
+  $('m1').setAttribute('opacity',p(t,4.3,0.4));
+  $('m2c').setAttribute('cx',X(i2));$('m2c').setAttribute('cy',Y(D[i2][1]));$('m2t').setAttribute('x',X(i2)-20);$('m2t').setAttribute('y',Y(D[i2][1])+72);$('m2t').textContent='12 nov. : démission';
+  $('m2').setAttribute('opacity',p(t,5.6,0.4));
+  $('m3c').setAttribute('cx',X(i3));$('m3c').setAttribute('cy',Y(D[i3][1]));$('m3t').setAttribute('x',X(i3)-26);$('m3t').setAttribute('y',Y(D[i3][1])+8);
+  const k3=p(t,6.6,0.8); $('m3t').textContent='−'+Math.round(41*k3)+' %';$('m3s').setAttribute('x',X(i3)-26);$('m3s').setAttribute('y',Y(D[i3][1])+44);$('m3s').textContent='20 nov. · 125,53 $';
+  $('m3').setAttribute('opacity',p(t,6.5,0.4));
+  $('m4t').setAttribute('x',X(i4));$('m4t').setAttribute('y',Y(D[i4][1])-58);$('m4t').textContent='+31,5 %';$('m4s').setAttribute('x',X(i4));$('m4s').setAttribute('y',Y(D[i4][1])-26);$('m4s').textContent='lundi 23 nov.';
+  $('m4').setAttribute('opacity',p(t,7.8,0.4));
+  $('srcA').style.opacity=p(t,8.2,0.5);
+  // scène B : le radar
+  scene($('sB'),t,10.2,16.2);
+  show($('fb1'),p(t,10.5,0.4),20); show($('cmp'),p(t,11.1,0.4),20);
+  $('vA').textContent=Math.round(20*p(t,11.4,1.0))+' %'; $('vB').textContent=Math.round(13*p(t,11.8,1.0))+' %';
+  show($('fb2'),p(t,13.0,0.5),20); $('srcB').style.opacity=p(t,13.6,0.5);
+  // scène C : les comptes
+  $('sC').style.opacity=p(t,16.2,0.4); $('sC').style.transform=`translateY(${(1-p(t,16.2,0.4))*30}px)`;
+  show($('fc1'),p(t,16.5,0.4),20); show($('fc2'),p(t,17.4,0.4),20);
+  const km=p(t,17.8,1.0); $('mc').textContent=Math.round(84*km)+'/100'; $('mc').style.opacity=Math.min(1,km*2);
+  show($('fc3'),p(t,18.8,0.4),20);
+  const kc=p(t,20.6,0.5); const cta=$('cta'); cta.style.opacity=kc; cta.style.transform=`scale(${0.9+0.1*kc})`;
+  const glow=t>21.1?0.5+0.5*Math.sin((t-21.1)*3):0; cta.querySelector('.a').style.boxShadow=`0 0 ${40*glow}px rgba(29,158,117,${0.45*glow})`;
+  show($('foot'),p(t,2.1,0.5),20);
+  $('deco').style.transform=`rotate(${t*1.2}deg)`; $('deco').style.opacity=p(t,2.0,0.5);
+};
+window.renderFrame(0);
+</script></body></html>
