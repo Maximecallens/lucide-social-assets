@@ -1,0 +1,24 @@
+L'info qui a fait tomber le patron de Nvidia était publique 14 jours avant. Pouvait-on la voir ?
+
+29 octobre. Le New York Times rapporte que Jensen Huang aurait été la cible d'un espion chinois. Nvidia dément.
+Ce jour-là, sur 47 articles consacrés à Nvidia, 6 en parlent. Puis presque plus rien pendant 10 jours.
+L'action clôture à 213,66 $.
+
+12 novembre : Huang démissionne. 20 novembre : l'action clôture à 125,53 $ (−41 % depuis le 29 octobre). Pas seulement à cause du scandale : élections de mi-mandat, chute des semi-conducteurs, vente massive sur l'IA.
+Lundi 23 novembre : Huang est réintégré. +31,5 % en une séance.
+
+J'ai voulu savoir si un « radar » automatique aurait sonné à temps. Je l'ai testé sur 30 grandes valeurs américaines, 12 mois, 7 490 jours de cotation : pic d'articles (×3), tonalité des news en baisse, volume d'échanges (×2).
+→ Sur Nvidia : aucune alerte complète de tout l'épisode. Le premier signal partiel (pic d'articles + volume) arrive le 12 novembre, quand l'action a déjà perdu 30 % depuis son sommet.
+→ Sur les 30 valeurs : 50 alertes. Une baisse de plus de 5 % a suivi dans la semaine 1 fois sur 5 (20 %), contre 13 % un jour pris au hasard.
+→ 4 alertes sur 5 n'ont donc servi à rien. Pire : vendre sur ce genre de signal, c'est risquer de vendre au pire moment, comme le 20 novembre, dernière séance avant un +31,5 %.
+
+Conclusion : les news arrivent noyées dans le bruit, ou trop tard, déjà dans le prix. Ce qui ne bouge pas à la vitesse des titres, ce sont les comptes de l'entreprise.
+Début décembre, après la chute, Nvidia affiche sur Lucide un Core Quality de 84/100 : 70 % de rentabilité du capital investi, 66 % de marge opérationnelle.
+
+Votre action vient de chuter ? Avant de vendre sous le coup de l'émotion, regardez ce qui s'est passé historiquement après une chute comparable, selon la qualité de l'entreprise (outil gratuit, sans inscription) 👉 lucide.finance/outils/action-en-chute?utm_source=facebook&utm_medium=social&utm_campaign=radar_news&utm_content=lucide_li_c3_19
+
+Et vous, vous aviez vu passer l'info du 29 octobre ?
+
+⚠️ Contenu informatif, ne constitue pas un conseil en investissement. Résultats passés (backtest), non garantis. Sources : cours et actualités EODHD, communiqués Nvidia.
+
+#Nvidia #Bourse #Investissement #Backtest #FinancePersonnelle

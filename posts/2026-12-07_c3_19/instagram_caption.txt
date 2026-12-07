@@ -1,0 +1,18 @@
+L'info qui a fait tomber le patron de Nvidia était publique 14 jours avant. Pouvait-on la voir ?
+
+📰 29 oct. : le NYT rapporte que Jensen Huang aurait été visé par un espion chinois. 6 articles sur 47 consacrés à Nvidia ce jour-là. Action : 213,66 $
+📉 20 nov. : 125,53 $ (−41 %), sur fond de scandale, d'élections et de chute des valeurs de l'IA
+📈 23 nov. : Huang réintégré, +31,5 % en une séance
+
+🧪 J'ai testé un radar automatique de news (pic d'articles, tonalité, volume) sur 30 grandes valeurs US pendant 12 mois :
+→ Nvidia : aucune alerte complète ; 1er signal partiel le 12 nov., déjà −30 % depuis le sommet
+→ 50 alertes : une baisse de plus de 5 % a suivi 1 fois sur 5, contre 13 % au hasard
+
+Les news arrivent noyées ou trop tard. Les comptes racontent autre chose : début décembre, le Core Quality Lucide de Nvidia est à 84/100.
+
+Votre action a chuté ? Avant de vendre, regardez ce qui s'est passé historiquement après une chute comparable (outil gratuit).
+👉 Lien en bio : lucide.finance/outils/action-en-chute
+
+⚠️ Contenu informatif, pas un conseil en investissement. Résultats passés.
+
+#nvidia #bourse #investissement #backtest #actions #financepersonnelle #investirenbourse #lucide
