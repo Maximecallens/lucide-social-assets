@@ -12,7 +12,7 @@ Et ces fonds facturent chaque année leurs frais de gestion, que leur gérant fa
 
 Le repère, utile même sans Lucide : avant de garder un fonds, comparez-le à son indice sur 10 ans, frais compris. S'il ne fait pas mieux, vous payez des frais pour un résultat que l'indice vous donnait. Le « placement de 5 minutes » du titre, c'est un fonds indiciel (ETF) qui suit l'indice moins ses frais, sur PEA ou compte-titres. Ce n'est pas une recommandation.
 
-Arrêtez de décider au feeling, ou sur la réputation d'un gérant. C'est ce que fait Lucide :
+Arrêtez de décider au feeling, ou sur la réputation d'un gérant. Lucide vous donne les faits :
 → vos fonds vérifiés par ISIN : frais réels, performance, risque
 → les mêmes règles pour chaque fonds et ~25 000 actions, publiées sur lucide.finance/methodologie
 → des données tirées des comptes publiés, et vous gardez la décision
