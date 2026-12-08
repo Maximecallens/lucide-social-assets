@@ -1,0 +1,112 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;background:#0A1628;font-family:Inter,sans-serif;color:#fff;position:relative;overflow:hidden}
+.deco{position:absolute}
+h1{position:absolute;left:80px;right:70px;top:250px;font-family:'Inter Display',Inter,sans-serif;font-weight:800;font-size:78px;line-height:1.05;letter-spacing:-2.5px}
+h1 span{display:inline-block}
+h1 em{font-style:normal;color:#1D9E75}
+.stat{position:absolute;left:80px;right:80px;top:690px;display:flex;align-items:center;gap:30px}
+.big{font-family:'Inter Display',Inter,sans-serif;font-weight:800;font-size:150px;line-height:.9;letter-spacing:-6px;color:#5DCAA5;font-variant-numeric:tabular-nums;white-space:nowrap}
+.big small{font-size:90px;letter-spacing:-2px}
+.st{font-size:30px;line-height:1.22;font-weight:600}
+.st span{display:block;color:#A9B6C8;font-size:23px;font-weight:500;margin-top:6px}
+.card{position:absolute;left:80px;right:80px;background:#0F2036;border:2px solid #1C3550;border-radius:30px;padding:22px 34px}
+#men{top:866px}
+.hd{display:flex;align-items:center;justify-content:space-between}
+.pill{border:2px solid #1D9E75;border-radius:999px;padding:6px 18px;font-size:22px;letter-spacing:2px;color:#5DCAA5;font-weight:600}
+.ht{font-size:25px;color:#A9B6C8}
+.ht b{color:#fff;font-variant-numeric:tabular-nums}
+svg text{font-family:Inter}
+#hz{top:1262px;padding:20px 34px 18px}
+.gt{font-size:27px;font-weight:700;margin-bottom:6px}
+.gt span{color:#A9B6C8;font-weight:500}
+.br{display:flex;align-items:center;gap:16px;margin:5px 0}
+.br .l{width:110px;font-size:25px;color:#A9B6C8}
+.br .tr{flex:1;height:28px;background:#0A1628;border-radius:10px;overflow:hidden}
+.br .f{height:100%;border-radius:10px;background:#A9B6C8}
+.br .v{line-height:1;width:150px;text-align:right;font-family:'Inter Display';font-size:34px;font-weight:800;font-variant-numeric:tabular-nums}
+.key{position:absolute;left:60px;right:60px;top:1268px;font-size:36px;font-weight:700;text-align:center;line-height:1.25}
+.key em{font-style:normal;color:#5DCAA5}
+.key .s{display:block;color:#A9B6C8;font-weight:600;font-size:28px;margin-top:14px}
+.cta{position:absolute;left:80px;right:80px;top:1448px;border:3px solid #1D9E75;background:#0F2E33;color:#5DCAA5;border-radius:20px;padding:14px 24px;font-size:31px;font-weight:700;text-align:center;display:flex;align-items:center;justify-content:center;gap:18px}
+.cta small{display:block;font-size:23px;color:#A9B6C8;font-weight:500;margin-top:4px}
+.disc{position:absolute;left:50px;right:50px;top:1592px;color:#A9B6C8;font-size:17px;text-align:center;line-height:1.35}
+</style></head><body>
+<svg class="deco" id="deco" viewBox="0 0 400 400" width="700" height="700" style="right:-330px;top:-230px">
+<rect x="58" y="58" width="284" height="284" transform="rotate(45 200 200)" fill="none" stroke="#123a44" stroke-width="2"/>
+<rect x="108" y="108" width="184" height="184" transform="rotate(45 200 200)" fill="none" stroke="#123a44" stroke-width="2"/></svg>
+
+<h1><span class="w"><em>9</em></span> <span class="w">gérants</span> <span class="w">pros</span> <span class="w">sur</span> <span class="w"><em>10</em></span><br><span class="w">perdent</span> <span class="w">contre</span> <span class="w">un</span><br><span class="w">placement</span> <span class="w">que</span> <span class="w">vous</span><br><span class="w">pouvez</span> <span class="w">ouvrir</span> <span class="w">en</span><br><span class="w"><em>5</em></span> <span class="w"><em>minutes.</em></span></h1>
+
+<div class="stat" id="stat">
+  <div class="big"><span id="n1">0,0</span><small>&nbsp;%</small></div>
+  <div class="st">des fonds actifs « grandes valeurs US » font moins bien que le S&amp;P&nbsp;500 sur 15 ans.<span>Source : SPIVA, S&amp;P Dow Jones Indices, au 30/06/2026.</span></div>
+</div>
+
+<div class="card" id="men">
+  <div class="hd"><span class="pill">MYTHE VS RÉALITÉ</span><span class="ht">Battus par l'indice : <b id="cnt">0</b> / 10</span></div>
+  <svg width="908" height="275" viewBox="0 0 908 275" style="display:block;margin-top:6px" id="msvg">
+    <g id="idx"><line x1="10" x2="898" y1="140" y2="140" stroke="#1D9E75" stroke-width="5" stroke-dasharray="16 10"/>
+    <text x="10" y="172" fill="#5DCAA5" font-size="23" font-weight="700" text-anchor="start">L'indice (S&amp;P 500)</text></g>
+  </svg>
+</div>
+
+<div class="card" id="hz">
+  <div class="gt">Part des fonds battus <span>· selon la durée</span></div>
+  <div id="bars"></div>
+</div>
+
+<div class="key" id="key">Avant de payer un gérant,<br>comparez-le à <em>son indice, frais compris</em>.<span class="s">Lucide le fait pour vos fonds, par ISIN : frais réels, performance, risque. Mêmes règles pour chaque fonds. Vous décidez.</span></div>
+
+<div class="cta" id="cta">
+  <svg viewBox="0 0 100 100" width="62" height="62"><rect x="17" y="17" width="66" height="66" transform="rotate(45 50 50)" fill="none" stroke="#0F6E56" stroke-width="5"/><rect x="31" y="31" width="38" height="38" transform="rotate(45 50 50)" fill="none" stroke="#1D9E75" stroke-width="4"/><circle cx="50" cy="50" r="9" fill="#1D9E75"/></svg>
+  <div>Ce que coûte votre Livret A → lucide.finance<small>Outil gratuit « Votre épargne qui dort », sans inscription</small></div>
+</div>
+<div class="disc" id="disc">Source : SPIVA U.S. Mid-Year 2026, fonds actifs grandes capitalisations US vs S&amp;P 500, au 30/06/2026.<br>Un ETF suit l'indice moins ses frais. Performances passées, pas une prévision. Ne constitue pas un conseil en investissement.</div>
+
+<script>
+window.DURATION=22;
+const clamp=(x)=>Math.max(0,Math.min(1,x));
+const ease=(x)=>{x=clamp(x);return 1-Math.pow(1-x,3)};
+const inout=(x)=>{x=clamp(x);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2};
+const p=(t,a,d)=>ease((t-a)/d);
+const $=(id)=>document.getElementById(id);
+const fr=(v,d=1)=>v.toFixed(d).replace('.',',');
+function show(el,k,dy=40){el.style.opacity=k;el.style.transform=`translateY(${(1-k)*dy}px)`;}
+// 10 silhouettes
+const NS='http://www.w3.org/2000/svg',svg=$('msvg'),men=[];
+const WIN=4; // l'unique gagnant (position arbitraire, illustrative)
+for(let i=0;i<10;i++){
+  const g=document.createElementNS(NS,'g');
+  g.innerHTML='<circle cx="0" cy="-58" r="17"/><path d="M-26 -4 Q-26 -36 0 -36 Q26 -36 26 -4 Z"/>';
+  svg.appendChild(g);men.push(g);
+}
+// barres horizons
+const H=[['1 an',78.69],['3 ans',76.63],['5 ans',89.32],['10 ans',83.33],['15 ans',90.49],['20 ans',92.61]];
+$('bars').innerHTML=H.map((h,i)=>`<div class="br"><div class="l">${h[0]}</div><div class="tr"><div class="f" id="bf${i}"${i==4?' style="background:#5DCAA5"':''}></div></div><div class="v" id="bv${i}">0,0 %</div></div>`).join('');
+window.renderFrame=function(t){
+  document.querySelectorAll('.w').forEach((w,i)=>show(w,p(t,-0.3+i*0.07,0.35),50));
+  show($('stat'),p(t,1.6,0.5),40);
+  $('n1').textContent=fr(90.49*inout((t-1.8)/1.2));
+  show($('men'),p(t,3.6,0.5),60);
+  let c=0;
+  men.forEach((g,i)=>{
+    const x=55+i*88;
+    const kin=p(t,3.9+i*0.06,0.4);
+    const start=4.9+(i<WIN?i:i-1)*0.32;
+    let y=140, fill='#fff', op=kin;
+    if(i===WIN){const k=inout((t-8.2)/0.8);y=140-55*k;fill=k>0.5?'#5DCAA5':'#fff';}
+    else{const k=inout((t-start)/0.6);y=140+110*k;if(k>0.5){fill='#A9B6C8';op=kin*(1-0.45*k);c++;}}
+    g.setAttribute('transform',`translate(${x} ${y})`);g.setAttribute('fill',fill);g.style.opacity=op;
+  });
+  $('cnt').textContent=c;
+  $('idx').style.opacity=p(t,3.9,0.5);
+  const kh=p(t,9.6,0.5)*(1-p(t,14.2,0.4));show($('hz'),kh,60);
+  H.forEach((h,i)=>{const k=inout((t-10.0-i*0.25)/1.0);$('bf'+i).style.width=(h[1]*k)+'%';$('bv'+i).textContent=fr(h[1]*k)+' %';});
+  const kk=p(t,14.7,0.5);show($('key'),kk,20);
+  const kc=p(t,19.6,0.5),cta=$('cta');cta.style.opacity=kc;cta.style.transform=`scale(${0.9+0.1*kc})`;
+  show($('disc'),p(t,3.6,0.6),10);
+  $('deco').style.transform=`rotate(${(0.6+Math.min(t,20))*1.5}deg)`;
+};
+window.renderFrame(0);
+</script></body></html>
