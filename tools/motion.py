@@ -1,7 +1,8 @@
 """Motion design Lucide : rend une animation HTML image par image puis encode en MP4 (1080x1920, 30 fps).
 
 Usage : python3 tools/motion.py <dossier>   (le dossier contient motion.html qui expose window.renderFrame(t) en secondes
-                                           et window.DURATION ; produit video.mp4 + poster.jpg)
+                                           et window.DURATION ; produit video.mp4 + poster.jpg,
+                                           puis ajoute une piste son de audio/ : voir add_sound)
 """
 import subprocess
 import sys
@@ -32,7 +33,37 @@ def render(folder):
                         "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100", "-shortest",
                         "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p", "-crf", "18",
                         "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(folder / "video.mp4")], check=True)
+    add_sound(folder)
     print(folder / "video.mp4")
+
+
+def add_sound(folder):
+    """Remplace la piste muette par une piste de audio/ tirée au hasard (jamais celle de la vidéo précédente).
+
+    La piste utilisée est notée dans <dossier>/audio.txt. En cas d'échec, la vidéo muette est conservée.
+    Pour rendre sans son : variable d'environnement LUCIDE_SANS_SON=1.
+    """
+    import os
+    if os.environ.get("LUCIDE_SANS_SON") == "1":
+        return
+    root = Path(__file__).resolve().parent.parent
+    previous = ""
+    notes = sorted((root / "posts").glob("*/audio.txt"), key=lambda f: f.parent.name)
+    notes = [f for f in notes if f.parent.resolve() != folder.resolve()]
+    if notes:
+        previous = notes[-1].read_text(encoding="utf-8").strip()
+    video, tmp_out = folder / "video.mp4", folder / "video_son.mp4"
+    try:
+        out = subprocess.run([sys.executable, str(root / "tools" / "add_audio.py"), str(video), str(tmp_out),
+                              "--exclude", previous, "--volume", "0.9"], capture_output=True, text=True, check=True).stdout
+        track = [l for l in out.splitlines() if l.startswith("AUDIO=")][-1].split("=", 1)[1]
+        tmp_out.replace(video)
+        (folder / "audio.txt").write_text(track + "\n", encoding="utf-8")
+        print(f"son : {track}")
+    except Exception as e:  # la publication ne doit jamais échouer à cause du son
+        if tmp_out.exists():
+            tmp_out.unlink()
+        print(f"SON NON AJOUTÉ (vidéo muette conservée) : {e}")
 
 
 if __name__ == "__main__":
