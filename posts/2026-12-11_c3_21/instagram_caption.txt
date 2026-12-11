@@ -9,7 +9,7 @@ Pourquoi ça a l'air de marcher ? 20 à 30 % des replis tombent d'eux-mêmes ent
 
 ✅ Le repère : testez un niveau « qui marche » sur des données aléatoires. S'il y marche aussi, il ne prouve rien.
 
-Dormez tranquille sur vos lignes : avec Lucide, chaque action est notée sur 100 à partir de ses comptes publiés, mêmes règles pour toutes. Vous gardez la décision.
+Dormez tranquille sur vos lignes : avec Lucide, les actions sont notées sur 100 à partir de leurs comptes publiés, avec les mêmes règles pour toutes. Vous gardez la décision.
 
 👉 Lien en bio : lucide.finance/blog/bot-de-trading-rentable
 
