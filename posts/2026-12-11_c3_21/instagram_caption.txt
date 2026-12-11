@@ -1,0 +1,18 @@
+J'ai testé Fibonacci sur un marché qui n'existe pas. Ce qui s'est passé devrait inquiéter tous les traders.
+Sur des cours tirés au hasard, la méthode a trouvé une combinaison « gagnante » à chaque fois.
+
+🎲 10 ans de cours horaires 100 % aléatoires
+🔁 2 662 combinaisons testées
+📉 Gain moyen par trade : −0,0100 %. Exactement le spread.
+
+Pourquoi ça a l'air de marcher ? 20 à 30 % des replis tombent d'eux-mêmes entre 38,2 % et 61,8 %.
+
+✅ Le repère : testez un niveau « qui marche » sur des données aléatoires. S'il y marche aussi, il ne prouve rien.
+
+Dormez tranquille sur vos lignes : avec Lucide, chaque action est notée sur 100 à partir de ses comptes publiés, mêmes règles pour toutes. Vous gardez la décision.
+
+👉 Lien en bio : lucide.finance/blog/bot-de-trading-rentable
+
+⚠️ Contenu informatif, pas un conseil en investissement. Données simulées.
+
+#trading #bourse #fibonacci #analysetechnique #investissement #backtest #financepersonnelle #epargne #lucide

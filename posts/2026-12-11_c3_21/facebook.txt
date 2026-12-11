@@ -1,0 +1,29 @@
+J'ai testé Fibonacci sur un marché qui n'existe pas. Ce qui s'est passé devrait inquiéter tous les traders.
+Sur des cours tirés au hasard, la méthode a trouvé une combinaison « gagnante » à chaque fois.
+
+Mon test n°3, sur un marché où rien n'est prévisible :
+→ 10 ans de cours horaires 100 % aléatoires
+→ 2 662 combinaisons de déclencheur, objectif et stop
+→ 3 tirages sur 5 : elle reste « gagnante » sur la 2e moitié des données
+→ gain moyen par trade : −0,0100 %. Exactement le spread.
+
+Pourquoi ça a l'air de marcher ? 20 à 30 % des replis tombent seuls entre 38,2 % et 61,8 %. Et avec un objectif de 0,5 % et un stop de 1,5 %, le hasard seul donne 75 % de trades gagnants… et une espérance nulle, moins les frais.
+
+Le coût : des soirées perdues, une fausse certitude, des frais à chaque trade.
+
+Le repère, avec ou sans Lucide : avant de croire un niveau « qui marche », testez-le sur des données aléatoires. S'il y marche aussi, il ne prouve rien.
+
+Dormez tranquille sur vos lignes : avec Lucide, vous regardez les comptes, pas des niveaux de prix.
+→ des actions notées sur 100 à partir de leurs comptes publiés (EODHD)
+→ 13 critères, les mêmes règles pour toutes, écrites à l'avance
+→ une méthode publique (lucide.finance/methodologie), et vous gardez la décision
+
+👉 Le test complet : lucide.finance/blog/bot-de-trading-rentable?utm_source=facebook&utm_medium=social&utm_campaign=serie_trading&utm_content=lucide_li_c3_21
+
+Avant de chercher le bon trade, regardez ce que votre Livret A vous coûte 👉 lucide.finance/outils/epargne-qui-dort?utm_source=facebook&utm_medium=social&utm_campaign=serie_trading&utm_content=lucide_li_c3_21
+
+Et vous, avez-vous déjà tracé des Fibonacci « qui marchaient » ?
+
+⚠️ Contenu informatif, ne constitue pas un conseil en investissement. Backtest sur données simulées, résultats passés non garantis.
+
+#Trading #Bourse #Fibonacci #Investissement #AnalyseTechnique
