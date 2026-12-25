@@ -1,0 +1,10 @@
+{
+ "pill": "FIN D'ANNÉE",
+ "eyebrow": "VOTRE PORTEFEUILLE",
+ "title": "Combien de <em>soirées</em><br>sur vos actions<br>cette année&nbsp;?",
+ "title_size": 86,
+ "middle_html": "<div class=\"vs\"><div class=\"a\"><div class=\"k\" style=\"display:flex;align-items:center;gap:12px\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\"><path d=\"M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z\" fill=\"#A9B6C8\"/></svg>VOS SOIRÉES</div><div style=\"font-family:'Inter Display';font-size:84px;font-weight:800;line-height:1;color:#FFFFFF\">22&nbsp;h&nbsp;47</div><div class=\"muted\" style=\"margin-top:14px\">rapport annuel, page&nbsp;187.<br>Rien de tranché.</div></div><div class=\"b\"><div class=\"k\" style=\"display:flex;align-items:center;gap:12px\">{CHECK}AVEC LUCIDE</div><div style=\"font-family:'Inter Display';font-size:84px;font-weight:800;line-height:1;color:#1D9E75\">1&nbsp;grille</div><div class=\"muted\" style=\"margin-top:14px\">pour toutes vos lignes.<br><b style=\"color:#fff\">Vous décidez.</b></div></div></div>",
+ "chips": [],
+ "cta": "Notez votre portefeuille &rarr; gratuit, sans inscription",
+ "alt": "Visuel Lucide : combien de soirées sur vos actions cette année ? À gauche, vos soirées : 22 h 47, rapport annuel page 187, rien de tranché. À droite, avec Lucide : une seule grille pour toutes vos lignes, vous décidez. Diagnostic de portefeuille gratuit, sans inscription."
+}
