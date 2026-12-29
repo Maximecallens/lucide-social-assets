@@ -1,0 +1,26 @@
+Le « croisement doré » : le signal préféré des graphistes. Je l'ai testé sur 38 ans.
+Il a bien fait ce qu'on attend de lui. Et c'est justement là que ça coûte.
+
+La règle : quand la moyenne des 50 derniers jours passe au-dessus de celle des 200 jours, on investit. Sinon, on sort. S&P 500 dividendes réinvestis, 1988-2026, 0,10 % de frais par changement :
+→ pire chute : −34 % au lieu de −55 %
+→ rendement : +9,5 % par an au lieu de +11,2 %
+→ CAC 40 depuis 2003 : 10 000 € deviennent environ 26 200 € avec la règle, contre 53 000 € sans rien faire.
+
+Pourquoi ? Les moyennes réagissent en retard : on sort après une partie de la baisse, on revient après une partie de la reprise. (Honnêteté : le cash est compté à 0 %, ce qui pénalise un peu la règle.)
+
+Le repère, avec ou sans outil : avant d'adopter un signal qui « protège », chiffrez ce qu'il vous coûte sur 20 ans.
+
+Arrêtez de décider au feeling, ou au croisement de deux courbes. Lucide fait l'analyse, vous gardez la décision :
+→ les comptes de l'entreprise, pas des moyennes de prix
+→ les mêmes 13 critères pour toutes les actions, écrits à l'avance
+→ une méthode publique (lucide.finance/methodologie)
+
+👉 Votre action a chuté ? Voyez ce qui a suivi, historiquement, après des chutes comparables, sans inscription : lucide.finance/outils/action-en-chute?utm_source=linkedin&utm_medium=social&utm_campaign=signaux_miracles&utm_content=lucide_li_c3_26
+
+Avant de chercher le bon trade, regardez ce que votre Livret A vous coûte 👉 lucide.finance/outils/epargne-qui-dort?utm_source=linkedin&utm_medium=social&utm_campaign=serie_trading&utm_content=lucide_li_c3_26
+
+Et vous, avez-vous déjà vendu « parce que le graphique l'annonçait » ?
+
+⚠️ Contenu informatif, ne constitue pas un conseil en investissement. Backtest sur données historiques, résultats passés non garantis.
+
+#Bourse #Trading #AnalyseTechnique #Investissement #PEA

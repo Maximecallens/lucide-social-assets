@@ -1,0 +1,10 @@
+{
+ "pill": "J'AI TESTÉ",
+ "eyebrow": "SÉRIE TRADING · SIGNAUX MIRACLES",
+ "title": "Le « croisement <em>doré</em> ».<br>Je l'ai testé<br>sur 38&nbsp;ans.",
+ "title_size": 74,
+ "middle_html": "<div class=\"card col\" style=\"padding:20px 30px 16px;gap:6px;width:100%\"><div style=\"font-size:22px;letter-spacing:2px;font-weight:600;color:#A9B6C8\">MOYENNE 50 JOURS × MOYENNE 200 JOURS</div><svg width=\"836\" height=\"120\" viewBox=\"0 0 836 150\"><path d=\"M10 120 C 120 118, 220 112, 330 92 S 560 50, 826 34\" fill=\"none\" stroke=\"#A9B6C8\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><path d=\"M10 138 C 110 140, 200 128, 300 104 S 420 52, 500 44 S 700 18, 826 10\" fill=\"none\" stroke=\"#5DCAA5\" stroke-width=\"5\"/><circle cx=\"381\" cy=\"74\" r=\"14\" fill=\"#1D9E75\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><text x=\"381\" y=\"130\" text-anchor=\"middle\" font-family=\"Inter\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\">Le signal</text></svg></div><div class=\"vs\" style=\"margin-top:16px\"><div class=\"a\"><div class=\"k\">RESTER INVESTI</div><div style=\"font-family:'Inter Display';font-size:58px;font-weight:800;line-height:1;color:#FFFFFF\">+11,2&nbsp;%<span style=\"font-size:28px;font-weight:600;color:#A9B6C8\">/an</span></div><div class=\"muted\" style=\"margin-top:10px\">pire chute : <b style=\"color:#fff\">−55&nbsp;%</b></div></div><div class=\"b\"><div class=\"k\">CROISEMENT DORÉ</div><div style=\"font-family:'Inter Display';font-size:58px;font-weight:800;line-height:1;color:#1D9E75\">?</div><div class=\"muted\" style=\"margin-top:10px\">pire chute : <b style=\"color:#fff\">?</b></div></div></div><div class=\"muted\" style=\"font-size:20px;margin-top:12px\">S&amp;P 500 dividendes réinvestis, 1988-2026 · résultats passés</div>",
+ "chips": [],
+ "cta": "<span style=\"font-size:27px\">Le résultat &darr; dans le post</span>",
+ "alt": "Série trading, signaux miracles : le croisement doré (moyenne mobile 50 jours qui passe au-dessus de la moyenne 200 jours) testé sur 38 ans de S&P 500 dividendes réinvestis, 1988-2026. Rester investi : +11,2 % par an, pire chute −55 %. Croisement doré : résultat à découvrir dans le post."
+}
