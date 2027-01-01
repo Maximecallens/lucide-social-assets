@@ -1,0 +1,32 @@
+PER de 28,6. Cher ou pas ?
+Presque tout le monde répond en regardant ce seul chiffre. C'est là que l'émotion prend la main.
+
+Le duel, avec les données Lucide (source EODHD) :
+Schneider Electric : PER de 28,6 au 01/01/2027.
+Dassault Systèmes : PER de 23,3 au 16/12/2026.
+À première vue, deux prix voisins.
+
+Maintenant, comparez chacun à son propre passé :
+Schneider Electric se paie 28,6 fois ses bénéfices quand sa médiane sur 10 ans est de 19,8 : 44 % au-dessus de son habitude.
+Dassault Systèmes se paie 23,3 fois ses bénéfices quand sa médiane sur 10 ans est de 46,4 : environ 50 % en dessous.
+
+Même ordre de grandeur. Deux situations opposées. Et ni l'un ni l'autre ne dit « achetez » ou « vendez » : un PER bas peut signaler des bénéfices qui inquiètent, un PER haut une croissance que le marché attend.
+
+Le repère, utile même sans Lucide : avant de juger un PER, posez 3 questions.
+1. Face à son passé : où est-il par rapport à sa médiane sur 10 ans ?
+2. Face à son secteur : un éditeur de logiciels ne se lit pas comme une banque.
+3. Avec la croissance : les bénéfices suivent-ils le prix ?
+
+Arrêtez de décider au feeling : Lucide fait ce travail pour vous.
+→ le PER de chaque action comparé à sa médiane sur 10 ans, avec l'EV/EBITDA et le P/FCF
+→ les mêmes règles pour toutes les actions, publiées sur lucide.finance/methodologie
+→ des données tirées des comptes publiés
+→ vous gardez la décision
+
+👉 Voyez le PER de Schneider Electric face à son passé, fiche gratuite : lucide.finance/actions/schneider-electric?utm_source=facebook&utm_medium=social&utm_campaign=serie_recherche&utm_content=lucide_li_c3_27
+
+Et vous, quand vous regardez un PER, vous le comparez à quoi ?
+
+⚠️ Contenu informatif, ne constitue pas un conseil en investissement. Chiffres passés.
+
+#PER #Bourse #AnalyseFondamentale #PEA #Investissement
